@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Agriculture Hub | Crops</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #f4f6f8;
+    text-align: center;
+}
+
+header {
+    background: #2e8b57;
+    color: white;
+    padding: 20px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+h2 {
+    margin: 60px 0 20px;
+    color: #2e8b57;
+}
+
+/* Sections */
+.section {
+    margin-bottom: 60px;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.crop {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.crop img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* 🔥 BOUNCE ANIMATION */
+@keyframes bounce {
+    0%   { transform: scale(0.9); }
+    50%  { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* Apply animation when targeted */
+:target {
+    animation: bounce 0.6s ease;
+}
+
+/* Smooth scroll (bonus ✨) */
+html {
+    scroll-behavior: smooth;
+}
+
+footer {
+    background: #2e8b57;
+    color: white;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Agriculture Hub</h1>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="farming.html">Farming Types</a></li>
+<li><a href="crops.html">Crops</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- INDOOR -->
+<div id="indoor" class="section">
+<h2>Indoor Farming Crops</h2>
+<div class="grid">
+<div class="crop"><img src="rice.jpeg"><h3>Rice</h3></div>
+<div class="crop"><img src="potato.jpeg"><h3>Potato</h3></div>
+<div class="crop"><img src="cotton.jpeg"><h3>Cotton</h3></div>
+</div>
+</div>
+
+<!-- TERRACE -->
+<div id="terrace" class="section">
+<h2>Terrace Farming Crops</h2>
+<div class="grid">
+<div class="crop"><img src="chilli.jpeg"><h3>Chili</h3></div>
+<div class="crop"><img src="groundnut.jpeg"><h3>Groundnut</h3></div>
+<div class="crop"><img src="pumpkin.jpeg"><h3>pumpkin</h3>/div>
+</div>
+</div>
+
+<!-- OUTDOOR -->
+<div id="outdoor" class="section">
+<h2>Outdoor Farming Crops</h2>
+<div class="grid">
+<div class="crop"><img src="wheat.jpeg"><h3>Wheat</h3></div>
+<div class="crop"><img src="maize.jpeg"><h3>Maize</h3></div>
+<div class="crop"><img src="sugarcane.jpeg"><h3>Sugarcane</h3></div>
+</div>
+</div>
+
+<footer>
+<p>© 2026 Agriculture Hub</p>
+</footer>
+
+</body>
+</html>

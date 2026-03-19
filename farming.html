@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Agriculture Hub | Farming Types</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f8;
+    text-align: center;
+}
+
+header {
+    background: #2e8b57;
+    color: white;
+    padding: 20px 0;
+}
+
+header h1 {
+    font-size: 2.2em;
+    margin-bottom: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background: white;
+    color: #2e8b57;
+    border-radius: 5px;
+}
+
+/* Title */
+h2 {
+    margin: 50px 0 30px;
+    color: #2e8b57;
+}
+
+/* Grid */
+.farming-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Link */
+.farming-grid a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #2e8b57;
+    color: white;
+    padding: 15px 0;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Agriculture Hub</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="farming.html" class="active">Farming Types</a></li>
+            <li><a href="crops.html">Crops</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<h2>Farming Types</h2>
+
+<section class="farming-grid">
+
+    <!-- Indoor -->
+    <a href="crops.html#indoor">
+        <div class="card">
+            <img src="indoor.jpeg" alt="Indoor Farming">
+            <h3>Indoor Farming</h3>
+            <p>Farming inside buildings using controlled environment.</p>
+        </div>
+    </a>
+
+    <!-- Outdoor -->
+    <a href="crops.html#outdoor">
+        <div class="card">
+            <img src="outdoor.jpeg" alt="Outdoor Farming">
+            <h3>Outdoor Farming</h3>
+            <p>Traditional farming in open fields with natural sunlight.</p>
+        </div>
+    </a>
+
+    <!-- Terrace -->
+    <a href="crops.html#terrace">
+        <div class="card">
+            <img src="terrac.jpeg" alt="Terrace Farming">
+            <h3>Terrace Farming</h3>
+            <p>Farming on rooftops or hill steps to save space.</p>
+        </div>
+    </a>
+
+</section>
+
+<footer>
+    <p>© 2026 Agriculture Hub. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
